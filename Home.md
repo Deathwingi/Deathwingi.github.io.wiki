@@ -20,3 +20,4 @@ def foo():
 1. list 3[link](https://github.com/Deathwingi/Deathwingi.github.io/wiki/_new)
 > kj
 
+link to the [[second]] page
